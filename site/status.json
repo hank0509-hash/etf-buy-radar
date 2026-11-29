@@ -1,5 +1,5 @@
 {
-  "run_time_taipei": "2026-11-29T00:18:13+08:00",
+  "run_time_taipei": "2026-11-30T06:13:55+08:00",
   "last_active_event_date": "2026-11-27",
   "ranked_stocks": 21,
   "stocks_with_official_recent_close": 21,
@@ -39,7 +39,7 @@
     "latest_holdings_date": "2026-11-27",
     "observed_dates": 23,
     "active_etf_snapshot_count": 25,
-    "new_snapshots": 23,
+    "new_snapshots": 0,
     "new_entry_codes": 112,
     "current_stock_codes": 175,
     "5_20_60_periods_ready": [
