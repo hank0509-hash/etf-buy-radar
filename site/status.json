@@ -1,47 +1,47 @@
 {
-  "run_time_taipei": "2026-12-18T03:53:26+08:00",
-  "last_active_event_date": "2026-12-17",
-  "ranked_stocks": 33,
-  "stocks_with_official_recent_close": 33,
-  "stocks_with_paid_in_capital": 30,
-  "active_etfs_with_valid_change_events": 14,
+  "run_time_taipei": "2026-12-19T03:57:14+08:00",
+  "last_active_event_date": "2026-12-18",
+  "ranked_stocks": 22,
+  "stocks_with_official_recent_close": 22,
+  "stocks_with_paid_in_capital": 20,
+  "active_etfs_with_valid_change_events": 9,
   "passive_etfs_with_unexpired_announced_additions": 4,
-  "unverified_index_announcements": 28,
+  "unverified_index_announcements": 27,
   "market_sources": [
     {
       "來源": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
       "狀態": "成功",
-      "筆數": 1400,
+      "筆數": 1401,
       "原因": ""
     },
     {
       "來源": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
       "狀態": "成功",
-      "筆數": 1098,
+      "筆數": 1099,
       "原因": ""
     },
     {
       "來源": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
       "狀態": "成功",
-      "筆數": 13771,
+      "筆數": 13675,
       "原因": ""
     },
     {
       "來源": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
       "狀態": "成功",
-      "筆數": 900,
+      "筆數": 903,
       "原因": ""
     }
   ],
   "scope": "partial ETF market coverage; latest public TWSE / TPEx close, not live prices",
   "risk_note": "ETF future-buy amount is a hypothetical continuation scenario, not an order.",
   "v8": {
-    "latest_holdings_date": "2026-12-17",
-    "observed_dates": 37,
-    "active_etf_snapshot_count": 24,
-    "new_snapshots": 24,
+    "latest_holdings_date": "2026-12-18",
+    "observed_dates": 38,
+    "active_etf_snapshot_count": 22,
+    "new_snapshots": 22,
     "new_entry_codes": 87,
-    "current_stock_codes": 172,
+    "current_stock_codes": 170,
     "5_20_60_periods_ready": [
       true,
       true,
@@ -49,7 +49,7 @@
     ],
     "partial_coverage": true,
     "source_errors": [
-      "無合格完整持股：3 檔ETF"
+      "無合格完整持股：5 檔ETF"
     ]
   }
 }
