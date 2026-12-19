@@ -1,5 +1,5 @@
 {
-  "run_time_taipei": "2026-12-19T03:57:14+08:00",
+  "run_time_taipei": "2026-12-20T03:14:06+08:00",
   "last_active_event_date": "2026-12-18",
   "ranked_stocks": 22,
   "stocks_with_official_recent_close": 22,
@@ -11,13 +11,13 @@
     {
       "來源": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
       "狀態": "成功",
-      "筆數": 1401,
+      "筆數": 1405,
       "原因": ""
     },
     {
       "來源": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
       "狀態": "成功",
-      "筆數": 1099,
+      "筆數": 1102,
       "原因": ""
     },
     {
@@ -39,7 +39,7 @@
     "latest_holdings_date": "2026-12-18",
     "observed_dates": 38,
     "active_etf_snapshot_count": 22,
-    "new_snapshots": 22,
+    "new_snapshots": 0,
     "new_entry_codes": 87,
     "current_stock_codes": 170,
     "5_20_60_periods_ready": [
