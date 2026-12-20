@@ -1,11 +1,11 @@
 {
-  "run_time_taipei": "2026-12-20T03:14:06+08:00",
+  "run_time_taipei": "2026-12-21T03:28:10+08:00",
   "last_active_event_date": "2026-12-18",
-  "ranked_stocks": 22,
-  "stocks_with_official_recent_close": 22,
-  "stocks_with_paid_in_capital": 20,
+  "ranked_stocks": 17,
+  "stocks_with_official_recent_close": 17,
+  "stocks_with_paid_in_capital": 15,
   "active_etfs_with_valid_change_events": 9,
-  "passive_etfs_with_unexpired_announced_additions": 4,
+  "passive_etfs_with_unexpired_announced_additions": 0,
   "unverified_index_announcements": 27,
   "market_sources": [
     {
