@@ -1,10 +1,10 @@
 {
-  "run_time_taipei": "2026-12-22T06:42:06+08:00",
-  "last_active_event_date": "2026-12-21",
-  "ranked_stocks": 25,
-  "stocks_with_official_recent_close": 21,
-  "stocks_with_paid_in_capital": 21,
-  "active_etfs_with_valid_change_events": 13,
+  "run_time_taipei": "2026-12-23T04:58:12+08:00",
+  "last_active_event_date": "2026-12-22",
+  "ranked_stocks": 28,
+  "stocks_with_official_recent_close": 28,
+  "stocks_with_paid_in_capital": 23,
+  "active_etfs_with_valid_change_events": 15,
   "passive_etfs_with_unexpired_announced_additions": 0,
   "unverified_index_announcements": 30,
   "market_sources": [
@@ -22,9 +22,9 @@
     },
     {
       "來源": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
-      "狀態": "失敗",
-      "筆數": 0,
-      "原因": "522 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+      "狀態": "成功",
+      "筆數": 13771,
+      "原因": ""
     },
     {
       "來源": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
@@ -36,12 +36,12 @@
   "scope": "partial ETF market coverage; latest public TWSE / TPEx close, not live prices",
   "risk_note": "ETF future-buy amount is a hypothetical continuation scenario, not an order.",
   "v8": {
-    "latest_holdings_date": "2026-12-21",
-    "observed_dates": 39,
-    "active_etf_snapshot_count": 23,
-    "new_snapshots": 23,
-    "new_entry_codes": 83,
-    "current_stock_codes": 172,
+    "latest_holdings_date": "2026-12-22",
+    "observed_dates": 40,
+    "active_etf_snapshot_count": 24,
+    "new_snapshots": 24,
+    "new_entry_codes": 82,
+    "current_stock_codes": 174,
     "5_20_60_periods_ready": [
       true,
       true,
@@ -49,7 +49,7 @@
     ],
     "partial_coverage": true,
     "source_errors": [
-      "無合格完整持股：4 檔ETF"
+      "無合格完整持股：3 檔ETF"
     ]
   }
 }
