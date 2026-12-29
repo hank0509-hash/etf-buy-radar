@@ -1,18 +1,18 @@
 {
-  "run_time_taipei": "2026-12-29T08:16:10+08:00",
-  "last_active_event_date": "2026-12-28",
-  "ranked_stocks": 19,
-  "stocks_with_official_recent_close": 3,
-  "stocks_with_paid_in_capital": 0,
-  "active_etfs_with_valid_change_events": 11,
+  "run_time_taipei": "2026-12-30T05:53:53+08:00",
+  "last_active_event_date": "2026-12-29",
+  "ranked_stocks": 51,
+  "stocks_with_official_recent_close": 51,
+  "stocks_with_paid_in_capital": 44,
+  "active_etfs_with_valid_change_events": 15,
   "passive_etfs_with_unexpired_announced_additions": 0,
   "unverified_index_announcements": 25,
   "market_sources": [
     {
       "來源": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
-      "狀態": "失敗",
-      "筆數": 0,
-      "原因": "HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Read timed out. (read timeout=25)"
+      "狀態": "成功",
+      "筆數": 1406,
+      "原因": ""
     },
     {
       "來源": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
@@ -23,25 +23,25 @@
     {
       "來源": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
       "狀態": "成功",
-      "筆數": 13797,
+      "筆數": 13837,
       "原因": ""
     },
     {
       "來源": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-      "狀態": "失敗",
-      "筆數": 0,
-      "原因": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+      "狀態": "成功",
+      "筆數": 906,
+      "原因": ""
     }
   ],
   "scope": "partial ETF market coverage; latest public TWSE / TPEx close, not live prices",
   "risk_note": "ETF future-buy amount is a hypothetical continuation scenario, not an order.",
   "v8": {
-    "latest_holdings_date": "2026-12-28",
-    "observed_dates": 43,
+    "latest_holdings_date": "2026-12-29",
+    "observed_dates": 44,
     "active_etf_snapshot_count": 25,
     "new_snapshots": 25,
-    "new_entry_codes": 75,
-    "current_stock_codes": 210,
+    "new_entry_codes": 89,
+    "current_stock_codes": 213,
     "5_20_60_periods_ready": [
       true,
       true,
